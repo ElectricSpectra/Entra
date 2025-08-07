@@ -1,0 +1,17 @@
+POST https://render-7pvc.onrender.com/api/v1/hackrx/run
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer 4977c6157a8ced510f335202fa73e847d88a4e983d621d46463baa8a63d6c559
+
+{
+  "documents": "https://hackrx.blob.core.windows.net/assets/Test%20/Test%20Case%20HackRx.pptx?sv=2023-01-03&spr=https&st=2025-08-04T18%3A36%3A56Z&se=2026-08-05T18%3A36%3A00Z&sr=b&sp=r&sig=v3zSJ%2FKW4RhXaNNVTU9KQbX%2Bmo5dDEIzwaBzXCOicJM%3D",
+  "questions": [
+    
+    "Hospitalization coverage and sub-limits",
+    "Is domiciliary hospitalization covered?",
+    "Telemedicine and maternity benefits",
+    "Specialized treatment limits",
+    "Waiting periods for diseases"
+  ]
+}
+

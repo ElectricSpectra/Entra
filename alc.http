@@ -1,0 +1,13 @@
+POST http://localhost:8000/api/v1/hackrx/run
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer 4977c6157a8ced510f335202fa73e847d88a4e983d621d46463baa8a63d6c559
+
+{
+  "documents": "https://hackrx.blob.core.windows.net/assets/Test%20/Salary%20data.xlsx?sv=2023-01-03&spr=https&st=2025-08-04T18%3A46%3A54Z&se=2026-08-05T18%3A46%3A00Z&sr=b&sp=r&sig=sSoLGNgznoeLpZv%2FEe%2FEI1erhD0OQVoNJFDPtqfSdJQ%3D",
+  "questions": [
+        "1. What is the phone number of Aditya Roy?",
+        "2. What is the pincode of Anjali Shah?",
+        "3. What is the highest salary earned by a person named Aarav Sharma?"
+   ]
+}
